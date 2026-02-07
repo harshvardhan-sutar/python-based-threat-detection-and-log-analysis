@@ -1,0 +1,14 @@
+{
+  "rule_name": "Suspicious PowerShell Execution",
+  "description": "Detects PowerShell commands containing commonly abused keywords (Living-off-the-Land attack)",
+  "event_type": "suspicious_powershell",
+  "process_name": "powershell.exe",
+  "suspicious_keywords": [
+    "-enc",
+    "ExecutionPolicy Bypass",
+    "IEX",
+    "DownloadString"
+  ],
+  "severity": "High",
+  "mitre_technique_id": "T1059.001"
+}

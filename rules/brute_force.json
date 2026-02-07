@@ -1,0 +1,13 @@
+{
+  "rule_name": "Brute Force Login Detection",
+  "description": "Detects multiple failed login attempts from a single source IP within a time window",
+  "event_type": "failed_login",
+  "keywords": {
+    "windows": "EventID=4625",
+    "linux": "Failed password"
+  },
+  "threshold": 5,
+  "time_window_seconds": 300,
+  "mitre_technique_id": "T1110",
+  "severity": "high"
+}

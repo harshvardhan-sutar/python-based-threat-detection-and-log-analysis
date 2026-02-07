@@ -1,0 +1,37 @@
+# Linux-style auth log (failed SSH/password)
+# Format: YYYY-MM-DD HH:MM:SS Failed password for user USERNAME from x.x.x.x
+2025-02-07 07:30:01 Failed password for user root from 192.168.1.20
+2025-02-07 07:30:03 Failed password for user root from 192.168.1.20
+2025-02-07 07:30:05 Failed password for user root from 192.168.1.20
+2025-02-07 07:30:07 Failed password for user root from 192.168.1.20
+2025-02-07 07:30:09 Failed password for user root from 192.168.1.20
+2025-02-07 07:30:11 Failed password for user root from 192.168.1.20
+2025-02-07 07:30:13 Failed password for user root from 192.168.1.20
+2025-02-07 07:30:15 Failed password for user root from 192.168.1.20
+2025-02-07 07:30:17 Failed password for user root from 192.168.1.20
+2025-02-07 07:30:19 Failed password for user root from 192.168.1.20
+2025-02-07 07:30:21 Failed password for user root from 192.168.1.20
+2025-02-07 07:45:00 Accepted password for user deploy from 10.0.0.10
+2025-02-07 08:00:22 Failed password for user ubuntu from 172.16.0.5
+2025-02-07 08:00:24 Failed password for user ubuntu from 172.16.0.5
+2025-02-07 08:00:26 Failed password for user ubuntu from 172.16.0.5
+2025-02-07 08:00:28 Failed password for user ubuntu from 172.16.0.5
+2025-02-07 08:00:30 Failed password for user ubuntu from 172.16.0.5
+2025-02-07 08:00:32 Failed password for user ubuntu from 172.16.0.5
+2025-02-07 08:00:34 Failed password for user ubuntu from 172.16.0.5
+2025-02-07 08:00:36 Failed password for user ubuntu from 172.16.0.5
+2025-02-07 08:00:38 Failed password for user ubuntu from 172.16.0.5
+2025-02-07 08:00:40 Failed password for user ubuntu from 172.16.0.5
+2025-02-07 08:00:42 Failed password for user ubuntu from 172.16.0.5
+2025-02-07 08:00:44 Failed password for user ubuntu from 172.16.0.5
+2025-02-07 08:00:46 Failed password for user ubuntu from 172.16.0.5
+2025-02-07 08:00:48 Failed password for user ubuntu from 172.16.0.5
+2025-02-07 08:00:50 Failed password for user ubuntu from 172.16.0.5
+2025-02-07 08:00:52 Failed password for user ubuntu from 172.16.0.5
+2025-02-07 08:00:54 Failed password for user ubuntu from 172.16.0.5
+2025-02-07 08:00:56 Failed password for user ubuntu from 172.16.0.5
+2025-02-07 08:00:58 Failed password for user ubuntu from 172.16.0.5
+2025-02-07 08:01:00 Failed password for user ubuntu from 172.16.0.5
+2025-02-07 08:30:00 Accepted password for user admin from 192.168.1.1
+2025-02-07 09:15:01 Failed password for user mysql from 10.10.10.10
+2025-02-07 09:15:03 Failed password for user mysql from 10.10.10.10

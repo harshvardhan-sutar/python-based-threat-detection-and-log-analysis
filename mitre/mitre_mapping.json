@@ -1,0 +1,14 @@
+{
+  "T1110": {
+    "technique_id": "T1110",
+    "technique_name": "Brute Force",
+    "tactic": "Credential Access",
+    "description": "Adversaries may use brute force techniques to gain access to accounts when passwords are unknown or when password hashes are obtained."
+  },
+  "T1059.001": {
+    "technique_id": "T1059.001",
+    "technique_name": "Command and Scripting Interpreter: PowerShell",
+    "tactic": "Execution",
+    "description": "Adversaries may abuse PowerShell to execute malicious payloads. Use of -enc, Bypass, IEX, or DownloadString is commonly associated with fileless execution and living-off-the-land attacks."
+  }
+}
