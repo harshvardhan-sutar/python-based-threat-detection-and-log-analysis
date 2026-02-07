@@ -2,8 +2,6 @@
 
 A beginner-friendly, rule-based **Security Operations Center (SOC)** style project that parses system logs, detects threats (brute-force logins and suspicious PowerShell), and generates alerts and incident reports with **MITRE ATT&CK** mapping.
 
-Ideal for **cybersecurity portfolios**, **SOC analyst interviews**, and learning log analysis and detection engineering.
-
 ---
 
 ## Features
