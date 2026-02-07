@@ -1,0 +1,69 @@
+{
+  "alert_type": "Brute Force Login Detection",
+  "source_ip": "192.168.1.20",
+  "failed_attempts": 11,
+  "time_window_start": "2025-02-07 07:25:09",
+  "time_window_end": "2025-02-07 07:30:21",
+  "time_detected": "2026-02-07 16:58:39",
+  "mitre_technique_id": "T1110",
+  "targeted_users": [
+    "root"
+  ],
+  "events": [
+    {
+      "timestamp": "2025-02-07 07:30:01",
+      "user": "root",
+      "source": "linux"
+    },
+    {
+      "timestamp": "2025-02-07 07:30:03",
+      "user": "root",
+      "source": "linux"
+    },
+    {
+      "timestamp": "2025-02-07 07:30:05",
+      "user": "root",
+      "source": "linux"
+    },
+    {
+      "timestamp": "2025-02-07 07:30:07",
+      "user": "root",
+      "source": "linux"
+    },
+    {
+      "timestamp": "2025-02-07 07:30:09",
+      "user": "root",
+      "source": "linux"
+    },
+    {
+      "timestamp": "2025-02-07 07:30:11",
+      "user": "root",
+      "source": "linux"
+    },
+    {
+      "timestamp": "2025-02-07 07:30:13",
+      "user": "root",
+      "source": "linux"
+    },
+    {
+      "timestamp": "2025-02-07 07:30:15",
+      "user": "root",
+      "source": "linux"
+    },
+    {
+      "timestamp": "2025-02-07 07:30:17",
+      "user": "root",
+      "source": "linux"
+    },
+    {
+      "timestamp": "2025-02-07 07:30:19",
+      "user": "root",
+      "source": "linux"
+    },
+    {
+      "timestamp": "2025-02-07 07:30:21",
+      "user": "root",
+      "source": "linux"
+    }
+  ]
+}

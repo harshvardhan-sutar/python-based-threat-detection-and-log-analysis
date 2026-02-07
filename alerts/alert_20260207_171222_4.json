@@ -1,0 +1,64 @@
+{
+  "alert_type": "Brute Force Login Detection",
+  "source_ip": "203.0.113.50",
+  "failed_attempts": 10,
+  "time_window_start": "2025-02-07 08:17:23",
+  "time_window_end": "2025-02-07 08:22:33",
+  "time_detected": "2026-02-07 17:12:22",
+  "mitre_technique_id": "T1110",
+  "targeted_users": [
+    "root"
+  ],
+  "events": [
+    {
+      "timestamp": "2025-02-07 08:22:15",
+      "user": "root",
+      "source": "windows"
+    },
+    {
+      "timestamp": "2025-02-07 08:22:17",
+      "user": "root",
+      "source": "windows"
+    },
+    {
+      "timestamp": "2025-02-07 08:22:19",
+      "user": "root",
+      "source": "windows"
+    },
+    {
+      "timestamp": "2025-02-07 08:22:21",
+      "user": "root",
+      "source": "windows"
+    },
+    {
+      "timestamp": "2025-02-07 08:22:23",
+      "user": "root",
+      "source": "windows"
+    },
+    {
+      "timestamp": "2025-02-07 08:22:25",
+      "user": "root",
+      "source": "windows"
+    },
+    {
+      "timestamp": "2025-02-07 08:22:27",
+      "user": "root",
+      "source": "windows"
+    },
+    {
+      "timestamp": "2025-02-07 08:22:29",
+      "user": "root",
+      "source": "windows"
+    },
+    {
+      "timestamp": "2025-02-07 08:22:31",
+      "user": "root",
+      "source": "windows"
+    },
+    {
+      "timestamp": "2025-02-07 08:22:33",
+      "user": "root",
+      "source": "windows"
+    }
+  ]
+}

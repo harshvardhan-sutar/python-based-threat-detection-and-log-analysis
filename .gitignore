@@ -38,10 +38,10 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Project-generated output (run main.py to create these)
-alerts/*.json
-reports/*.md
-# alerts/.gitkeep and reports/.gitkeep are tracked so the folders exist when cloned
+# Project-generated output — currently tracked so others can see example alerts/reports on GitHub.
+# To stop tracking them later, uncomment the next two lines:
+# alerts/*.json
+# reports/*.md
 
 # Secrets / local config
 .env
