@@ -18,11 +18,18 @@ Ideal for **cybersecurity portfolios**, **SOC analyst interviews**, and learning
 
 ---
 
+## What’s Included (for GitHub)
+
+- **Sample logs** in `logs/` — `windows_security.log` and `linux_auth.log` with realistic failed-login and PowerShell entries so the engine produces alerts out of the box.
+- **Example output** in `examples/` — Sample alert JSON and incident reports (brute-force and PowerShell) so visitors can see the format without running the tool.
+
+---
+
 ## Project Structure
 
 ```
 ThreatDetectionEngine/
-├── logs/                    # Input log files
+├── logs/                    # Input log files (included for demo)
 │   ├── windows_security.log
 │   └── linux_auth.log
 ├── rules/                   # Detection rules (JSON)
@@ -34,8 +41,14 @@ ThreatDetectionEngine/
 │   └── log_parser.py        # Log parsing logic
 ├── alerts/                  # Generated alert JSON (created on run)
 ├── reports/                 # Generated incident reports (created on run)
+├── examples/                # Sample alerts & reports (committed for demo)
+│   ├── example_alert_brute_force.json
+│   ├── example_alert_powershell.json
+│   ├── example_report_brute_force.md
+│   ├── example_report_powershell.md
+│   └── README.md
 ├── main.py                  # Entry point
-├── HOW_IT_WORKS.md         # Detailed project guide
+├── HOW_IT_WORKS.md          # Detailed project guide
 └── README.md
 ```
 
@@ -91,6 +104,7 @@ Technique names and descriptions are stored in `mitre/mitre_mapping.json` and ar
 ## Documentation
 
 - **[HOW_IT_WORKS.md](HOW_IT_WORKS.md)** — Explains flow, which file stores what, and how detection and MITRE mapping work.
+- **[examples/README.md](examples/README.md)** — Describes the sample alerts and reports included in the repo.
 
 ---
 
